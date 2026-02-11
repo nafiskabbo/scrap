@@ -150,6 +150,9 @@ To adapt for a different website:
 - This is for educational/demonstration purposes
 - For production use, consider using official APIs when available
 
+## Contribution
+- Please create pull request to contribute
+
 ## 📄 License
 
 MIT License - feel free to use and modify as needed.
