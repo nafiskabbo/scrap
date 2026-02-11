@@ -1,4 +1,4 @@
-# Web Scraper for Public Websites
+# Web Scraper for Public Websites [Python]
 
 A scalable Python web scraper that extracts data from public websites and exports to Excel. Includes autocomplete functionality to merge scraped data with existing datasets.
 
